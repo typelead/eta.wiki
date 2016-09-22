@@ -47,7 +47,7 @@ $ cd ghcvm-first
   |--ghcvm-first.cabal
   |
 ```
-  (Your directory structure may very based on the options you chose, such as the license type.)
+  (Your directory structure may vary based on the options you chose, such as the license type.)
 
 3. Add the files `Main.hs` and `Primes.hs` in `src/` as shown below.
   ```haskell
