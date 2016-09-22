@@ -6,9 +6,7 @@
 ### Instructions
 To install, clone the repo and run the install script at the root of the repo:
 ```
-$ git clone https://github.com/rahulmutt/ghcvm
+$ git clone --recursive https://github.com/rahulmutt/ghcvm
 $ cd ghcvm
 $ ./install.sh
 ```
-
-The last instruction of the install script will be to add GHCVM_PACKAGE_PATH to the environment, please do so to make things work.
