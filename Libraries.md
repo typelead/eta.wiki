@@ -1,0 +1,1 @@
+To see the list of all supported libraries, see the GitHub repo of [ghcvm-package](https://github.com/rahulmutt/ghcvm-hackage).
