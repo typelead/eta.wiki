@@ -9,14 +9,14 @@ In GHCVM, there are primarily two workflows:
 ## Without CabalVM
 1. Create a new file called `Main.hs` and put the following as its contents:
   ```haskell
--- Main.hs
-module Main where
+  -- Main.hs
+  module Main where
+  
+  primes = filterPrime [2..]
+    where filterPrime (p:xs) =
+            p : filterPrime [x | x <- xs, x `mod` p /= 0]
 
-primes = filterPrime [2..]
-  where filterPrime (p:xs) =
-          p : filterPrime [x | x <- xs, x `mod` p /= 0]
-
-main = putStrLn $ "The 101st prime is " ++ show (primes !! 100)
+  main = putStrLn $ "The 101st prime is " ++ show (primes !! 100)
 ```
 2. Run the following command on the command line to compile the program:
 
@@ -34,9 +34,9 @@ With CabalVM, things become *much* smoother.
 
 1. Create a new directory called `ghcvm-first` and enter it.
   ```
-$ mkdir ghcvm-first
-$ cd ghcvm-first
-```
+  $ mkdir ghcvm-first
+  $ cd ghcvm-first
+  ```
 
 2. Initialize the project with CabalVM.
   ```$ cabalvm init```
@@ -46,27 +46,27 @@ $ cd ghcvm-first
   |--src/
   |--ghcvm-first.cabal
   |
-```
+  ```
   Your directory structure may vary based on the options you chose, such as the license type.
 
 3. Add the files `Main.hs` and `Primes.hs` in `src/` as shown below.
   ```haskell
--- Main.hs
-module Main where
+  -- Main.hs
+  module Main where
 
-import Primes
+  import Primes
 
-main = putStrLn $ "The 101st prime is " ++ show (primes !! 100)
-```
+  main = putStrLn $ "The 101st prime is " ++ show (primes !! 100)
+  ```
 
   ```haskell
--- Primes.hs
-module Primes where
+  -- Primes.hs
+  module Primes where
 
-primes = filterPrime [2..]
-  where filterPrime (p:xs) =
-          p : filterPrime [x | x <- xs, x `mod` p /= 0]
-```
+  primes = filterPrime [2..]
+    where filterPrime (p:xs) =
+            p : filterPrime [x | x <- xs, x `mod` p /= 0]
+  ```
 4. Update `ghcvm-first.cabal`, adding an `other-modules:` field.
 
   ```    other-modules: Primes```
@@ -78,9 +78,9 @@ primes = filterPrime [2..]
 6. That build may have been slow. In order to make the build faster, configure the project to make a dynamic executable:
 
   ```
-$ cabalvm configure --enable-executable-dynamic
-$ cabalvm run
-```
+  $ cabalvm configure --enable-executable-dynamic
+  $ cabalvm run
+  ```
   Note that you don't have to run `configure` again from then on unless you want to revert it back to uberjar-mode with `--disable-executable-dynamic`.
 
 ## Contact Us
