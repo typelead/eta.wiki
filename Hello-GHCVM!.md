@@ -85,5 +85,5 @@ With CabalVM, things become *much* smoother.
 
 ## Contact Us
 If you had trouble with this tutorial, you can give us feedback by:
-- filing an issue about it
+- filing an [issue](https://github.com/rahulmutt/ghcvm/issues/new) about it
 - discussing with us on [Gitter](https://gitter.im/rahulmutt/ghcvm) 
