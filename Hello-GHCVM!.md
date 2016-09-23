@@ -84,4 +84,6 @@ With CabalVM, things become *much* smoother.
   Note that you don't have to run `configure` again from then on unless you want to revert it back to uberjar-mode with `--disable-executable-dynamic`.
 
 ## Contact Us
-If you had trouble with this tutorial, either file an issue about it, or join us on Gitter and let us know how we can improve it. Thanks for reading!
+If you had trouble with this tutorial, you can give us feedback by:
+- filing an issue about it
+- discussing with us on [Gitter](https://gitter.im/rahulmutt/ghcvm) 
